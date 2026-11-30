@@ -47,6 +47,8 @@ A lot of working skills are required for this project to succeed so i hope you u
 
 # BOM
 
+CSV version: [BOM.csv](BOM.csv)
+
 *Some modules are dependant based on the amount of floors accounted in the project (1-3)
 
 _Everything is calculated for the highest amount of floors - 3_
@@ -69,7 +71,7 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | F: U14, U17 | 3.3 V LDOs: logic (U17), switched sensor rail (U14) | TPS7A2033PDBVR | SOT-23-5 | 6 | $0.37 | $2.22 | [Mouser](https://www.mouser.com/en/ProductDetail/Texas-Instruments/TPS7A2033PDBVR?qs=hd1VzrDQEGjk%2FOBnRfKB4A%3D%3D) |
 | F: U16 | Tray-electrode ADC | ADS1115IDGSR | VSSOP-10 | 3 | $5.19 | $15.57 | [Mouser](https://www.mouser.com/en/ProductDetail/Texas-Instruments/ADS1115IDGSR?qs=IK5e5L0zOXjKCJoVMhYO%2FQ%3D%3D) |
 | F: U18 | Floor ID (1-Wire EEPROM) | DS28E07Q+T | TDFN-6, 3 × 3 mm | 3 | $2.31 | $6.93 | [Mouser](https://www.mouser.com/ProductDetail/Maxim-Integrated/DS28E07Q+T?qs=kmv/Ww32SUN5PBVtaB9uEw%3D%3D) |
-| F: U19 | PWM: 4 LED channels + tray excitation | PCA9685PW,118 | TSSOP-28  (board has HVQFN-28) | 3 | $4.02 | $12.06 | [Mouser](https://www.mouser.com/ProductDetail/NXP-Semiconductors/PCA9685PW118?qs=6YAT8rHPFU%2BtfwwKq4nwEQ%3D%3D) |
+| F: U19 | PWM: 4 LED channels + tray excitation | PCA9685BS,118 | HVQFN-28, 6 × 6 mm, exposed pad | 3 | $4.62 | $13.86 | [Mouser](https://www.mouser.com/c/?q=PCA9685BS%2C118) |
 | F: U20 | Floor-end cable buffer | P82B96TD,118 (NXP) | SOIC-8 | 3 | $6.15 | $18.45 | [Mouser](https://www.mouser.com/ProductDetail/NXP-Semiconductors/P82B96TD118/?qs=LOCUfHb8d9vV76HkGf93IA%3D%3D) |
 | M: C11 | Load-cell ADC, VIN2P–VIN2N | C0603C331J5GACTU (330 pF, 50 V, C0G) | 0603 | 1 | $0.11 | $0.11 | [Mouser](https://www.mouser.com/c/?q=C0603C331J5GACTU) |
 | M: C19 | Valve current-monitor filter | 06031F102K4T2A (1 nF, 100 V, X8R) | 0603 | 1 | $0.19 | $0.19 | [Mouser](https://www.mouser.com/en/ProductDetail/KYOCERA-AVX/06031F102K4T2A?qs=%252BdQmOuGyFcFZxL9GWikwcQ%3D%3D) |
@@ -96,7 +98,7 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | M: D21 | Surge-stopper gate network | 1N4148W (Diotec) | SOD-123F | 1 | $0.10 | $0.10 | [Mouser](https://www.mouser.com/en/ProductDetail/Diotec-Semiconductor/1N4148W?qs=OlC7AqGiEDmsbkbAeXQtXg%3D%3D) |
 | M: D23 | Input TVS | SMBJ33A (Semtech) | SMB (DO-214AA) | 1 | $0.77 | $0.77 | [Mouser](https://www.mouser.com/en/ProductDetail/Semtech/SMBJ33A?qs=jcD%2FCkGBYeN%2FjSJFT7pReg%3D%3D) |
 | M: Z1, Z2 | M1/M2 gate–source Zeners (15 V) | DDZ9702T-7 | SOD-523 | 2 | $0.44 | $0.88 | [Mouser](https://www.mouser.com/ProductDetail/Diodes-Incorporated/DDZ9702T-7?qs=mQbszxtPdlMoNc/zXqSxWA%3D%3D) |
-| M: F1 | Pump fuse, 3 A slow-blow | 0452003.MRL (Littelfuse NANO2 452) | NANO2, 6.1 × 2.69 mm | 1 | $2.26 | $2.26 | [Mouser](https://www.mouser.com/c/?q=0452003.MRL) |
+| M: F1 | Pump fuse, 3 A slow-blow | 0454003.MR (Littelfuse NANO2 454, 125 V) | NANO2, 6.1 × 2.69 mm | 1 | $2.25 | $2.25 | [Mouser](https://www.mouser.com/c/?q=0454003.MR) |
 | F: FB1 | Sensor-rail filter | BLM18PG221SN1D (220 Ω @ 100 MHz, 1.4 A) | 0603 | 3 | $0.14 | $0.42 | [Mouser](https://www.mouser.com/ProductDetail/Murata-Electronics/BLM18PG221SN1D?qs=uSeJpk%2F8In3JS43lpC2ejg%3D%3D) |
 | M: IC1<br>F: U15 | 5 V drivers: LED data + pump gate (M), LED gates (F) | 74AHCT125D,118 | SOIC-14 | 4 | $0.38 | $1.52 | [Mouser](https://www.mouser.com/en/ProductDetail/Nexperia/74AHCT125D118?qs=P62ublwmbi8WxHlonNNcrA%3D%3D) |
 | M: J1 | USB-C, programming / console | TE 2495155-1 | USB-C receptacle | 1 | $2.25 | $2.25 | [Mouser](https://www.mouser.com/en/ProductDetail/TE-Connectivity/2495155-1?qs=2FehpBK1j95l8dIFdQH6Ww%3D%3D) |
@@ -113,7 +115,7 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | M: PS1 | Buck, 5 V → 3.3 V | LMR33610ADDAR | HSOP-8 (exposed pad) | 1 | $2.39 | $2.39 | [Mouser](https://www.mouser.com/en/ProductDetail/Texas-Instruments/LMR33610ADDAR?qs=Cb2nCFKsA8qZzeebnoCDFA%3D%3D) |
 | M: Q1–Q9<br>F: Q12, Q13 | OE/nRESET drivers (Q1–Q6), 1-Wire shifters (Q7–Q9), sensor-bus isolation (Q12, Q13) | BSS138BK,215 | SOT-23 | 15 | $0.115 | $1.73 | [Mouser](https://www.mouser.com/en/ProductDetail/Nexperia/BSS138BK215?qs=A1cBxND5mHIu7uZeHkM5Xw%3D%3D) |
 | M: Q10 | Surge-stopper FET (M1) | FDB3632 | D²PAK (TO-263) | 1 | $4.92 | $4.92 | [Mouser](https://www.mouser.com/ProductDetail/ON-Semiconductor-Fairchild/FDB3632?qs=FOlmdCx%2BAA01N97Our1LAA%3D%3D) |
-| M: Q11 | Reverse-blocking FET (M2) | FDMS86152 (100 V, 6 mΩ) | Power56 (5 × 6 mm) | 1 | $7.44 | $7.44 | [Mouser](https://www.mouser.com/ProductDetail/onsemi-Fairchild/FDMS86152?qs=34uu%2BPIqodzE6MPOu0Ur6w%3D%3D) |
+| M: Q11 | Reverse-blocking FET (M2) | FDMS86101 (8 mΩ max @ 10 V gate) | Power56 (5 × 6 mm) | 1 | $2.99 | $2.99 | [Mouser](https://www.mouser.com/c/?q=FDMS86101) |
 | F: Q14, Q15 | LED channel switches CH1, CH2 | DMN4035LQ-7 | SOT-23 | 6 | $1.00 | $6.00 | [Mouser](https://www.mouser.com/ProductDetail/Diodes-Incorporated/DMN4035LQ-7?qs=EBDBlbfErPxRap3SjDUtkA%3D%3D) |
 | M: Q18–Q20 | Valve switches V1–V3 (3.3 V gate drive) | SI2356DS-T1-GE3 (40 V, 70 mΩ @ 2.5 V) | SOT-23 | 3 | $0.69 | $2.07 | [Mouser](https://www.mouser.com/c/?q=SI2356DS-T1-GE3) |
 | M: Q21 | Pump switch | FDMS86500L | Power56 (5 × 6 mm) | 1 | $4.19 | $4.19 | [Mouser](https://www.mouser.com/en/ProductDetail/onsemi/FDMS86500L?qs=unG0t268Z%2FHjzOt5KnlSWw%3D%3D) |
@@ -146,14 +148,13 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | M: R73 | U8 output-clamp divider (≈ 30 V) | RC0603FR-07115KL (115 kΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-07115KL) |
 | M: R59 | U8 UV/OV divider | RC0603FR-07243KL (243 kΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-07243KL) |
 | M: R62 | U8 shutdown pull-up | RC0603FR-071ML (1 MΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-071ML) |
-| M: SW1, SW2 | Reset / boot buttons | E-Switch TL3342 obsolete, not sold by Mouser: leave unfitted | 5.2 × 5.2 mm SMD | 2 | — | — | — |
-| **Total** |  |  |  |  |  | **$332.04** |  |
+| M: SW1, SW2 | Reset / boot buttons | E-Switch TL3342F160QG | 5.2 × 5.2 mm SMD | 2 | $0.59 | $1.18 | [Mouser](https://www.mouser.com/c/?q=TL3342F160QG) |
+| **Total** |  |  |  |  |  | **$330.56** |  |
 
 
 *Notice: These shipping costs are for a Balkan country so if youa re from EU or USA there are very high chances of having lower shipping costs*
 
 *Notice: These are just recommendations that i have found to be secure and hopefully the cheapest possible option available. Do your onw research if you think that better deals exist on the current market depending on when you are buing it*.
-
 ---
 
 # Features 
