@@ -254,7 +254,7 @@ Some files are in zip files due to github memory restrictions.
 Whether you want to order it trough PCBA or solder it manually you should refer to the BOM file.
 
 ```bash
-Hardware/BOM.csv
+BOM.csv
 ```
 
 I recommend getting PCBA or sorting them out before you start assembling because this is a big project with loads of components.
