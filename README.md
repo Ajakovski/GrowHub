@@ -237,6 +237,10 @@ _*Some pictures may have been distorted in order to fit them in the README.*
 Hardware/FULLY_ASSEMBLED_PROJECT.step
 ```
 
+It holds the hub (reservoir, pump, main board), all 3 floors (planter box, grid, lights lid, floor board) and the whole water system. The editable FreeCAD file is `Hardware/CAD_designs/growhub_design_v4.1_assembled.FCStd`.
+
+<img src="Documentation/Pictures/growhub_assembled.png" width="420" alt="GrowHub fully assembled, 3 floors">
+
 ### 1. Order the PCBs and 3D Model
 
 Navigate to: (For PCBs)
@@ -290,6 +294,55 @@ On the part with the PCB assembling you really just need to screw them in place 
 How to assemble the 3D model:
 
 The 3D prints arrive ready for stacking. There is no manual work needed and the latches for the PCBs are easy to mount on. The floors stack on top of each other safely so that they dont fall off so easily.
+
+Stack order from the bottom: hub (reservoir), then for each floor a planter box with its grid, then a lights lid. The next floor's planter box sits on the lid of the floor below, so each floor adds 400 mm and the 3-floor tower is about 1.49 m tall. **Turn every other floor 180°** (floor 2 faces the other way): that is what lines up the water pipes below.
+
+### 5. Water System: Pump, Pipes and Mounting
+
+<img src="Documentation/Pictures/growhub_water_system.png" width="420" alt="GrowHub water system: pump, risers, distribution pipes, filters and overflows">
+
+One pump in the reservoir feeds every floor. The water goes up, zig-zags through each floor and falls back down through the overflows ([route sketch](Documentation/growhub_water_route_v1.svg)).
+
+***How the water flows***
+
+1. **Pump.** A 24 V submersible pump sits on the reservoir floor on its suction feet, in the back-left corner, under floor 1's inlet. It pushes water up a 16 mm riser.
+2. **Into a floor.** The riser pushes into a snap-on coupler under the planter box. The coupler is screwed onto a bulkhead fitting that goes through the box floor, so the box stays watertight.
+3. **Across the floor.** Inside the box a 16 mm pipe runs along the back wall, just under the grid. A tee in the middle feeds an aquarium sponge filter that hangs in the water, so the fresh water enters through the filter.
+4. **Up to the next floor.** At the opposite corner the pipe turns up into the exit port. A riser goes through the lights lid frame into the next floor's coupler. Because every other floor is turned 180°, the same printed box works on every level and the water zig-zags left and right like in the sketch.
+5. **Top floor.** Its exit port gets a snap-on end cap. A 4th floor would connect there.
+6. **Overflow.** A standpipe in the front corner keeps the water 45 mm deep, which covers the bottom 30 mm of the net cups. Extra water runs down the standpipe into a drop pipe, falls into the floor below, and from floor 1 back into the reservoir.
+
+***Fitting positions*** (mm from the centre of the planter box, floor 1 orientation; x along the long side)
+
+| Fitting | Where | Hole |
+|---|---|---|
+| Inlet bulkhead + coupler | x −290, y +160, through the box floor | Ø21 in the planter box |
+| Exit port / riser to the next floor | x +290, y −160 | Ø36 in the lights lid frame |
+| Overflow standpipe | x +230, y −167, top 45 mm above the box floor | Ø21 in the planter box, Ø31 in the lid of the floor below |
+| Sponge filter | x 0, y +160, hanging from the tee | none |
+
+The holes are in the updated prints: `Hardware/CAD_designs/growhub_design_v4.1-planter_box_v1.2.step` and `Hardware/CAD_designs/growhub_design_v4.1-lights_v1.1.step`. Print these instead of planter_box_v1.1 and the old lights lid.
+
+***Water system parts (3 floors)***
+
+| Part | Spec | Qty |
+|---|---|---:|
+| Submersible pump | 24 V DC, brushless, at least 2.5 m head, 16 mm (½") outlet, under 3 A (fuse F1 is 3 A) | 1 |
+| Pipe | 16 mm OD, rigid PVC/PE (or 12/16 mm silicone hose) | ~4.5 m |
+| Bulkhead fitting with nut | 16 mm | 6 |
+| Snap-on (push-fit) coupler | 16 mm | 6 |
+| Snap-on end cap | 16 mm | 1 |
+| Elbow | 16 mm, 90° | 9 |
+| Tee | 16 mm, with a 10 mm branch | 3 |
+| Aquarium sponge filter | about Ø35 × 40 mm, push-on | 3 |
+| Suction feet | usually included with the pump | 4 |
+
+***Wiring***
+
+- **Pump:** plugs into **J2** on the main board (Molex Micro-Fit, 4 pin). The board switches it with Q21 and protects it with the 3 A fuse F1. Run the cable along the reservoir floor to the main board compartment and keep it away from the pump intake.
+- **Floors:** each floor board connects to the main board with one floor cable: **J4 / J14 / J15** on the main board to **J6** on the floor board. Run the cables up the back of the tower along a lights lid post. Floor 2 is turned 180°, so its board sits in the opposite corner and its cable crosses over at that level.
+- **Light plates:** each lights lid plugs into **J3** on its floor board.
+- **Power:** the 24 V adapter plugs into **J5** on the main board.
 
 ---
 
