@@ -149,11 +149,11 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | M: R59 | U8 UV/OV divider | RC0603FR-07243KL (243 kΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-07243KL) |
 | M: R62 | U8 shutdown pull-up | RC0603FR-071ML (1 MΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-071ML) |
 | M: SW1, SW2 | Reset / boot buttons | E-Switch TL3342F160QG | 5.2 × 5.2 mm SMD | 2 | $0.59 | $1.18 | [Mouser](https://www.mouser.com/c/?q=TL3342F160QG) |
-| X | Main PCB | JLCPCB | | 5 | 35$ | [JLCPCB](https://jlcpcb.com/) |
-| X | Floor PCB | JLCPCB | | 5 | 4$ | [JLCPCB](https://jlcpcb.com/) |
-| X | Shipping PCB | DHL Germany | If we ever ordered this it would go from germany cuz its cheaper for us | | 23$ | |
-| X | 3D Print | 3dprintmk | every part was included in the calculation | PLA material | 114$ | [3dprintmk](https://www.3dprintmk.com/calculator.html) |
-| **Total** |  |  |  |  |  | **$473.54** | cargo's excluded |
+| PCB: Main board | Bare PCB, main board (4-layer) | JLCPCB, min. order 5 boards | Bare board | 5 | $7.00 | $35.00 | [JLCPCB](https://jlcpcb.com/) |
+| PCB: Floor board | Bare PCB, floor board (3 used) | JLCPCB, min. order 5 boards | Bare board | 5 | $0.80 | $4.00 | [JLCPCB](https://jlcpcb.com/) |
+| Shipping: PCBs | PCB shipping, from Germany (cheaper for us) | DHL Germany | | 1 | $23.00 | $23.00 | |
+| 3D: Enclosure set | 3D-printed parts, every part included in the quote | 3dprintmk, PLA | 3D print | 1 | $114.00 | $114.00 | [3dprintmk](https://www.3dprintmk.com/calculator.html) |
+| **Total** |  |  |  |  |  | **$506.56** | Component shipping and import VAT excluded |
 
 
 *Notice: These shipping costs are for a Balkan country so if youa re from EU or USA there are very high chances of having lower shipping costs*
