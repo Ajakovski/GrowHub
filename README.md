@@ -149,14 +149,40 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | M: R59 | U8 UV/OV divider | RC0603FR-07243KL (243 kΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-07243KL) |
 | M: R62 | U8 shutdown pull-up | RC0603FR-071ML (1 MΩ) | 0603 | 1 | $0.12 | $0.12 | [Mouser](https://www.mouser.com/c/?q=RC0603FR-071ML) |
 | M: SW1, SW2 | Reset / boot buttons | E-Switch TL3342F160QG | 5.2 × 5.2 mm SMD | 2 | $0.59 | $1.18 | [Mouser](https://www.mouser.com/c/?q=TL3342F160QG) |
+| Off-board: ANT1 | 2.4 GHz antenna for U6 (U.FL) | Molex 146153-0100 (flex, U.FL, 100 mm) | Adhesive flex | 1 | $2.59 | $2.59 | [Mouser](https://www.mouser.com/c/?q=146153-0100) |
+| Off-board: PSU1 | 24 V power adapter (plugs into J5) | MEAN WELL GST220A24-R7B (24 V, 9.2 A, 221 W) | Desktop, 4-pin DIN | 1 | $72.40 | $72.40 | [Mouser](https://www.mouser.com/c/?q=GST220A24-R7B) |
+| Off-board: PSU1 cord | AC cord for PSU1 (IEC C14 inlet) | Qualtek 364018-01 (Schuko to C13, 1.8 m) | Power cord | 1 | $8.76 | $8.76 | [Digi-Key](https://www.digikey.com/en/products/detail/qualtek/364018-01/7360986) |
+| Off-board: P1 | Submersible pump (plugs into J2) | SAILFLO 800 L/h, 5 m head, 24 V brushless | Submersible | 1 | $12.53 | $12.53 | [AliExpress](https://www.aliexpress.com/item/32820471213.html) |
+| Off-board: V1-V3 | Floor valves (plug into J8-J10) | Direct-acting NC solenoid valve, 24 V DC, 6.5 W | 1/4" thread | 3 | $8.84 | $26.52 | [AliExpress](https://www.aliexpress.com/item/1005001385832132.html) |
+| Off-board: S10 | Load cell, tank mass (plugs into J11) | CZL-601 single-point load cell, 40 kg | Aluminium bar | 1 | $9.68 | $9.68 | [AliExpress](https://www.aliexpress.com/item/32832590009.html) |
+| Off-board: S11 | Float switch in the pump sump (plugs into J13) | Littelfuse 59630-1-T-02-A float switch | Panel mount | 1 | $9.68 | $9.68 | [Mouser](https://www.mouser.com/c/?q=59630-1-T-02-A) |
+| Off-board: E1-E4 | Leak (E1, J12) and tray (E2-E4, J7) electrode pins | M3 304 stainless screw + nut set (2 per electrode) | Screw kit | 1 | $6.22 | $6.22 | [AliExpress](https://www.aliexpress.com/item/4000148857984.html) |
+| Off-board: E1-E4 R | End-of-line resistor at each electrode | YAGEO MFR-25FBF52-1M (1 MΩ) | Axial THT | 4 | $0.10 | $0.40 | [Mouser](https://www.mouser.com/c/?q=MFR-25FBF52-1M) |
+| Off-board: LP1-LP3 W | Light plates: white LED strip (CH1) | FSLHE-24V-2835X144W10 white strip, 4000K, 5 m reel | 10 mm strip | 2 | $34.98 | $69.96 | [SuperLightingLED](https://www.superlightingled.com/24v-2835-white-high-output-led-strip-lights-high-brightness-511lm-ft-p-6396.html) |
+| Off-board: LP1-LP3 R | Light plates: deep red LED strip (CH2) | FSLSR-120-2835-660NM red strip, 660 nm, 5 m reel | 8 mm strip | 1 | $23.98 | $23.98 | [SuperLightingLED](https://www.superlightingled.com/fine-pitch-8mm-660nm-deep-red-2835-600-leds-strip-lights-p-6663.html) |
+| Off-board: LP1-LP3 profiles | Light plates: aluminium channel with 60° lens, 1 m | QSG-1506F aluminium channel, 60° lens, 1 m | 1 m channel | 18 | $7.99 | $143.82 | [SuperLightingLED](https://www.superlightingled.com/led-diffuser-aluminum-channel-with-60-lens-for-10mm-led-strip-light-p-4687.html) |
+| Off-board: W1 housings | Floor cable housings (both ends of 3 cables) | Molex 43025-1200 (Micro-Fit 3.0, 2×6) | Crimp housing | 6 | $0.81 | $4.86 | [Mouser](https://www.mouser.com/c/?q=43025-1200) |
+| Off-board: W3 housings | Light-plate cable housing | Molex 43645-0500 (Micro-Fit 3.0, 1×5) | Crimp housing | 3 | $0.46 | $1.38 | [Mouser](https://www.mouser.com/c/?q=43645-0500) |
+| Off-board: P1 housing | Pump cable housing | Molex 43645-0400 (Micro-Fit 3.0, 1×4) | Crimp housing | 1 | $0.43 | $0.43 | [Mouser](https://www.mouser.com/c/?q=43645-0400) |
+| Off-board: Micro-Fit crimps | Crimp terminals for every Micro-Fit housing | Molex 43030-0007 crimp (20–24 AWG) | Crimp terminal | 100 | $0.136 | $13.60 | [Mouser](https://www.mouser.com/c/?q=43030-0007) |
+| Off-board: V1-V3 housings | Valve cable housings | Amphenol G88MPH0222CEU (Micro Power Plus, 2-pos) | Crimp housing | 3 | $0.18 | $0.54 | [Mouser](https://www.mouser.com/c/?q=G88MPH02) |
+| Off-board: V1-V3 crimps | Valve cable crimp terminals | Amphenol G88MPC0232CEU crimp (16–18 AWG) | Crimp terminal | 6 | $0.13 | $0.78 | [Mouser](https://www.mouser.com/c/?q=G88MPC0232CEU) |
+| Off-board: S10 housing | Load-cell cable housing | JST PHR-5 | Crimp housing | 1 | $0.11 | $0.11 | [Mouser](https://www.mouser.com/c/?q=PHR-5) |
+| Off-board: S11/E housings | Float and electrode cable housings | JST PHR-2 | Crimp housing | 5 | $0.10 | $0.50 | [Mouser](https://www.mouser.com/c/?q=PHR-2) |
+| Off-board: PH crimps | Crimp terminals for the PH housings | JST SPH-002T-P0.5S crimp (24–30 AWG) | Crimp terminal | 25 | $0.035 | $0.88 | [Mouser](https://www.mouser.com/c/?q=SPH-002T-P0.5S) |
+| Off-board: wire | Hook-up wire for all cables (6 colours, red for 24 V) | SparkFun PRT-11375, 22 AWG stranded, 6 × 25 ft | Spool kit | 2 | $25.95 | $51.90 | [Digi-Key](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-11375/5956252) |
+| Off-board: M3 screws | PCB mounting screws (main board + 3 floor boards) | Essentra 50M030050K012, M3 × 12 mm, nylon | Screw | 16 | $0.12 | $1.92 | [Mouser](https://www.mouser.com/c/?q=50M030050K012) |
+| Off-board: M3 nuts | PCB mounting nuts | Keystone 4688, M3 nut, nylon | Nut | 16 | $0.15 | $2.40 | [Mouser](https://www.mouser.com/c/?q=Keystone%204688) |
 | PCB: Main board | Bare PCB, main board (4-layer) | JLCPCB, min. order 5 boards | Bare board | 5 | $7.00 | $35.00 | [JLCPCB](https://jlcpcb.com/) |
 | PCB: Floor board | Bare PCB, floor board (3 used) | JLCPCB, min. order 5 boards | Bare board | 5 | $0.80 | $4.00 | [JLCPCB](https://jlcpcb.com/) |
 | Shipping: PCBs | PCB shipping, from Germany (cheaper for us) | DHL Germany | | 1 | $23.00 | $23.00 | |
 | 3D: Enclosure set | 3D-printed parts, every part included in the quote | 3dprintmk, PLA | 3D print | 1 | $114.00 | $114.00 | [3dprintmk](https://www.3dprintmk.com/calculator.html) |
-| **Total** |  |  |  |  |  | **$506.56** | Component shipping and import VAT excluded |
+| **Total** |  |  |  |  |  | **$972.40** | Shipping, import VAT and water-system plumbing excluded |
 
 
 *Notice: These shipping costs are for a Balkan country so if youa re from EU or USA there are very high chances of having lower shipping costs*
+
+*Notice: This is the highest possible ammount of LEDs that it can accomodate, you dont have to buy all of them*
 
 *Notice: These are just recommendations that i have found to be secure and hopefully the cheapest possible option available. Do your onw research if you think that better deals exist on the current market depending on when you are buing it*.
 ---
