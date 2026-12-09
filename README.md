@@ -177,7 +177,15 @@ _M = main board (×1) · F = floor board (×3) · Qty = M + 3 × F. Capacitors w
 | PCB: Floor board | Bare PCB, floor board (3 used) | JLCPCB, min. order 5 boards | Bare board | 5 | $0.80 | $4.00 | [JLCPCB](https://jlcpcb.com/) |
 | Shipping: PCBs | PCB shipping, from Germany (cheaper for us) | DHL Germany | | 1 | $23.00 | $23.00 | |
 | 3D: Enclosure set | 3D-printed parts, every part included in the quote | 3dprintmk, PLA | 3D print | 1 | $114.00 | $114.00 | [3dprintmk](https://www.3dprintmk.com/calculator.html) |
-| **Total** |  |  |  |  |  | **$972.40** | Shipping, import VAT and water-system plumbing excluded |
+| Water: pipe | Water pipe: risers, floor runs, standpipes and drop pipes | Toro EHD1335-050 Blue Stripe poly, 0.510" ID (16 mm), 500 ft roll | 500 ft roll | 1 | $82.00 | $82.00 | [Irrigation King](https://www.irrigationking.com/1-2-500-57-psi-toro-blue-striper-poly-hose-ehd1335-050.html) |
+| Water: bulkheads | Bulkhead grommets: inlet and overflow through each box floor | Irrigation King RKGR0016 double-lip grommet, 12 mm ID, 21 mm OD | Rubber grommet | 6 | $0.18 | $1.08 | [Irrigation King](https://www.irrigationking.com/large-16mm-double-lip-grommet.html) |
+| Water: couplers | Through-floor couplers (riser and overflow connection) | Irrigation King RKB1616 16 mm barb x barb coupler | Insert barb coupler | 6 | $0.21 | $1.26 | [Irrigation King](https://www.irrigationking.com/insert-barb-connector-for-16mm-hose.html) |
+| Water: end cap | End cap on the top floor's exit port | Irrigation King RKF8-16 figure 8 end closure, 16 mm | End closure | 1 | $0.19 | $0.19 | [Irrigation King](https://www.irrigationking.com/figure-8-end-closure-for-hose.html) |
+| Water: elbows | 90 deg elbows (pipe runs and risers) | Irrigation King RKB1616L 16 mm barb elbow, 90° | Insert barb elbow | 9 | $0.16 | $1.44 | [Irrigation King](https://www.irrigationking.com/insert-barb-connector-elbow-for-16mm-hose.html) |
+| Water: tees | Tee in each floor run, feeds the sponge filter | Irrigation King RKB1616T 16 mm barb tee | Insert barb tee | 3 | $0.27 | $0.81 | [Irrigation King](https://www.irrigationking.com/insert-barb-connector-tee-for-16mm-hose.html) |
+| Water: tee reducers | Reduces each tee branch to 12 mm for the sponge filter | Irrigation King RKB1612 16 x 12 mm barb reducer | Insert barb reducer | 3 | $0.41 | $1.23 | [Irrigation King](https://www.irrigationking.com/insert-barb-reducer-16-mm-x-12-mm.html) |
+| Water: sponge filters | Aquarium sponge filter on each tee (fresh water enters through it) | Aquarium Co-Op Pre Filter Sponge (Mini), 12.7 mm hole, Ø38 mm, trimmed to ~40 mm | Foam sponge | 3 | $1.99 | $5.97 | [Aquarium Co-Op](https://www.aquariumcoop.com/products/pre-filter-sponge) |
+| **Total** |  |  |  |  |  | **$1066.38** | Shipping and import VAT excluded |
 
 
 *Notice: These shipping costs are for a Balkan country so if youa re from EU or USA there are very high chances of having lower shipping costs*
@@ -336,10 +344,10 @@ One pump in the reservoir feeds every floor. The water goes up, zig-zags through
 ***How the water flows***
 
 1. **Pump.** A 24 V submersible pump sits on the reservoir floor on its suction feet, in the back-left corner, under floor 1's inlet. It pushes water up a 16 mm riser.
-2. **Into a floor.** The riser pushes into a snap-on coupler under the planter box. The coupler is screwed onto a bulkhead fitting that goes through the box floor, so the box stays watertight.
-3. **Across the floor.** Inside the box a 16 mm pipe runs along the back wall, just under the grid. A tee in the middle feeds an aquarium sponge filter that hangs in the water, so the fresh water enters through the filter.
+2. **Into a floor.** A rubber bulkhead grommet sits in the Ø21 hole in the box floor, and a 16 mm barbed coupler is pushed through it. The riser pushes onto the coupler's lower barb and the floor pipe onto its upper barb. The grommet's double lip seals both sides of the floor, so the box stays watertight.
+3. **Across the floor.** Inside the box a 16 mm pipe runs along the back wall, just under the grid. A tee in the middle, reduced to 12 mm on its branch, feeds an aquarium sponge filter that hangs in the water, so the fresh water enters through the filter.
 4. **Up to the next floor.** At the opposite corner the pipe turns up into the exit port. A riser goes through the lights lid frame into the next floor's coupler. Because every other floor is turned 180°, the same printed box works on every level and the water zig-zags left and right like in the sketch.
-5. **Top floor.** Its exit port gets a snap-on end cap. A 4th floor would connect there.
+5. **Top floor.** Its exit port is closed with a figure 8 end closure. A 4th floor would connect there.
 6. **Overflow.** A standpipe in the front corner keeps the water 45 mm deep, which covers the bottom 30 mm of the net cups. Extra water runs down the standpipe into a drop pipe, falls into the floor below, and from floor 1 back into the reservoir.
 
 ***Fitting positions*** (mm from the centre of the planter box, floor 1 orientation; x along the long side)
@@ -358,13 +366,13 @@ The holes are in the updated prints: `Hardware/CAD_designs/growhub_design_v4.1-p
 | Part | Spec | Qty |
 |---|---|---:|
 | Submersible pump | 24 V DC, brushless, at least 2.5 m head, 16 mm (½") outlet, under 3 A (fuse F1 is 3 A) | 1 |
-| Pipe | 16 mm OD, rigid PVC/PE (or 12/16 mm silicone hose) | ~4.5 m |
-| Bulkhead fitting with nut | 16 mm | 6 |
-| Snap-on (push-fit) coupler | 16 mm | 6 |
-| Snap-on end cap | 16 mm | 1 |
-| Elbow | 16 mm, 90° | 9 |
-| Tee | 16 mm, with a 10 mm branch | 3 |
-| Aquarium sponge filter | about Ø35 × 40 mm, push-on | 3 |
+| Pipe | 16 mm PE poly tubing, 0.510" ID | ~4.5 m |
+| Bulkhead grommet | 16 mm double lip, 12 mm ID, 21 mm OD (fits the Ø21 holes) | 6 |
+| Coupler (through the grommet) | 16 mm barb × barb | 6 |
+| End cap | 16 mm figure 8 end closure | 1 |
+| Elbow | 16 mm barb, 90° | 9 |
+| Tee + reducer | 16 mm barb tee, branch reduced to 12 mm barb | 3 + 3 |
+| Aquarium sponge filter | Ø38 mm, 12.7 mm hole, trimmed to ~40 mm long, push-on | 3 |
 | Suction feet | usually included with the pump | 4 |
 
 ***Wiring***
